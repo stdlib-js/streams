@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-09)
+## Unreleased (2026-12-10)
 
 <section class="issues">
 
@@ -24,6 +24,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`570982b`](https://github.com/stdlib-js/stdlib/commit/570982b48ef649157c6c1a0997a951fa862021ec) - **docs:** add missing `@throws` tags [(#12748)](https://github.com/stdlib-js/stdlib/pull/12748) _(by Philipp Burckhardt)_
 -   [`4cc0866`](https://github.com/stdlib-js/stdlib/commit/4cc0866ee0c846b8780192f76d6c9f0501ef649c) - **chore:** fix JavaScript lint errors [(#13239)](https://github.com/stdlib-js/stdlib/pull/13239) _(by Ujjwal Verma)_
 
 </details>
@@ -36,8 +37,9 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
+-   Philipp Burckhardt
 -   Ujjwal Verma
 
 </section>
